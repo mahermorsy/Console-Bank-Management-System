@@ -1,0 +1,609 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\esraa\\c\u002B\u002B\\lessons\\MainBankProject\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{985F585F-5C2D-4646-970D-5B01511B8496}|MainBankProject\\MainBankProject.vcxproj|D:\\esraa\\c\u002B\u002B\\lessons\\MainBankProject\\MainBankProject\\ClsString.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{985F585F-5C2D-4646-970D-5B01511B8496}|MainBankProject\\MainBankProject.vcxproj|solutionrelative:MainBankProject\\ClsString.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{985F585F-5C2D-4646-970D-5B01511B8496}|MainBankProject\\MainBankProject.vcxproj|D:\\esraa\\c\u002B\u002B\\lessons\\MainBankProject\\MainBankProject\\ClsDate.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{985F585F-5C2D-4646-970D-5B01511B8496}|MainBankProject\\MainBankProject.vcxproj|solutionrelative:MainBankProject\\ClsDate.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{985F585F-5C2D-4646-970D-5B01511B8496}|MainBankProject\\MainBankProject.vcxproj|D:\\esraa\\c\u002B\u002B\\lessons\\MainBankProject\\MainBankProject\\clsPerson.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{985F585F-5C2D-4646-970D-5B01511B8496}|MainBankProject\\MainBankProject.vcxproj|solutionrelative:MainBankProject\\clsPerson.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{985F585F-5C2D-4646-970D-5B01511B8496}|MainBankProject\\MainBankProject.vcxproj|D:\\esraa\\c\u002B\u002B\\lessons\\MainBankProject\\MainBankProject\\ClsUtil.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{985F585F-5C2D-4646-970D-5B01511B8496}|MainBankProject\\MainBankProject.vcxproj|solutionrelative:MainBankProject\\ClsUtil.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{985F585F-5C2D-4646-970D-5B01511B8496}|MainBankProject\\MainBankProject.vcxproj|D:\\esraa\\c\u002B\u002B\\lessons\\MainBankProject\\MainBankProject\\ClsBankClient.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{985F585F-5C2D-4646-970D-5B01511B8496}|MainBankProject\\MainBankProject.vcxproj|solutionrelative:MainBankProject\\ClsBankClient.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{985F585F-5C2D-4646-970D-5B01511B8496}|MainBankProject\\MainBankProject.vcxproj|D:\\esraa\\c\u002B\u002B\\lessons\\MainBankProject\\MainBankProject\\ClsDeleteClient.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{985F585F-5C2D-4646-970D-5B01511B8496}|MainBankProject\\MainBankProject.vcxproj|solutionrelative:MainBankProject\\ClsDeleteClient.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{985F585F-5C2D-4646-970D-5B01511B8496}|MainBankProject\\MainBankProject.vcxproj|D:\\esraa\\c\u002B\u002B\\lessons\\MainBankProject\\MainBankProject\\clsListUsersScreen.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{985F585F-5C2D-4646-970D-5B01511B8496}|MainBankProject\\MainBankProject.vcxproj|solutionrelative:MainBankProject\\clsListUsersScreen.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{985F585F-5C2D-4646-970D-5B01511B8496}|MainBankProject\\MainBankProject.vcxproj|D:\\esraa\\c\u002B\u002B\\lessons\\MainBankProject\\MainBankProject\\MainBankProject.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{985F585F-5C2D-4646-970D-5B01511B8496}|MainBankProject\\MainBankProject.vcxproj|solutionrelative:MainBankProject\\MainBankProject.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{985F585F-5C2D-4646-970D-5B01511B8496}|MainBankProject\\MainBankProject.vcxproj|D:\\esraa\\c\u002B\u002B\\lessons\\MainBankProject\\MainBankProject\\ClsCurrency.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{985F585F-5C2D-4646-970D-5B01511B8496}|MainBankProject\\MainBankProject.vcxproj|solutionrelative:MainBankProject\\ClsCurrency.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{985F585F-5C2D-4646-970D-5B01511B8496}|MainBankProject\\MainBankProject.vcxproj|D:\\esraa\\c\u002B\u002B\\lessons\\MainBankProject\\MainBankProject\\clsCurrencyMainMenue.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{985F585F-5C2D-4646-970D-5B01511B8496}|MainBankProject\\MainBankProject.vcxproj|solutionrelative:MainBankProject\\clsCurrencyMainMenue.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{985F585F-5C2D-4646-970D-5B01511B8496}|MainBankProject\\MainBankProject.vcxproj|D:\\esraa\\c\u002B\u002B\\lessons\\MainBankProject\\MainBankProject\\clsCurrencyList.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{985F585F-5C2D-4646-970D-5B01511B8496}|MainBankProject\\MainBankProject.vcxproj|solutionrelative:MainBankProject\\clsCurrencyList.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{985F585F-5C2D-4646-970D-5B01511B8496}|MainBankProject\\MainBankProject.vcxproj|D:\\esraa\\c\u002B\u002B\\lessons\\MainBankProject\\MainBankProject\\clsFinCurrency.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{985F585F-5C2D-4646-970D-5B01511B8496}|MainBankProject\\MainBankProject.vcxproj|solutionrelative:MainBankProject\\clsFinCurrency.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{985F585F-5C2D-4646-970D-5B01511B8496}|MainBankProject\\MainBankProject.vcxproj|D:\\esraa\\c\u002B\u002B\\lessons\\MainBankProject\\MainBankProject\\ClsMainScreen.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{985F585F-5C2D-4646-970D-5B01511B8496}|MainBankProject\\MainBankProject.vcxproj|solutionrelative:MainBankProject\\ClsMainScreen.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{985F585F-5C2D-4646-970D-5B01511B8496}|MainBankProject\\MainBankProject.vcxproj|D:\\esraa\\c\u002B\u002B\\lessons\\MainBankProject\\MainBankProject\\ClsClientsList.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{985F585F-5C2D-4646-970D-5B01511B8496}|MainBankProject\\MainBankProject.vcxproj|solutionrelative:MainBankProject\\ClsClientsList.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{985F585F-5C2D-4646-970D-5B01511B8496}|MainBankProject\\MainBankProject.vcxproj|D:\\esraa\\c\u002B\u002B\\lessons\\MainBankProject\\MainBankProject\\ClsInputValidation.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{985F585F-5C2D-4646-970D-5B01511B8496}|MainBankProject\\MainBankProject.vcxproj|solutionrelative:MainBankProject\\ClsInputValidation.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{985F585F-5C2D-4646-970D-5B01511B8496}|MainBankProject\\MainBankProject.vcxproj|D:\\esraa\\c\u002B\u002B\\lessons\\MainBankProject\\MainBankProject\\ClsTransactionscreen.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{985F585F-5C2D-4646-970D-5B01511B8496}|MainBankProject\\MainBankProject.vcxproj|solutionrelative:MainBankProject\\ClsTransactionscreen.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{985F585F-5C2D-4646-970D-5B01511B8496}|MainBankProject\\MainBankProject.vcxproj|D:\\esraa\\c\u002B\u002B\\lessons\\MainBankProject\\MainBankProject\\clsUpdateCurrencyRate.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{985F585F-5C2D-4646-970D-5B01511B8496}|MainBankProject\\MainBankProject.vcxproj|solutionrelative:MainBankProject\\clsUpdateCurrencyRate.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{985F585F-5C2D-4646-970D-5B01511B8496}|MainBankProject\\MainBankProject.vcxproj|D:\\esraa\\c\u002B\u002B\\lessons\\MainBankProject\\MainBankProject\\clsCurrencyCalculator.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{985F585F-5C2D-4646-970D-5B01511B8496}|MainBankProject\\MainBankProject.vcxproj|solutionrelative:MainBankProject\\clsCurrencyCalculator.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{985F585F-5C2D-4646-970D-5B01511B8496}|MainBankProject\\MainBankProject.vcxproj|D:\\esraa\\c\u002B\u002B\\lessons\\MainBankProject\\MainBankProject\\ClsScreen.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{985F585F-5C2D-4646-970D-5B01511B8496}|MainBankProject\\MainBankProject.vcxproj|solutionrelative:MainBankProject\\ClsScreen.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{985F585F-5C2D-4646-970D-5B01511B8496}|MainBankProject\\MainBankProject.vcxproj|D:\\esraa\\c\u002B\u002B\\lessons\\MainBankProject\\MainBankProject\\clsLoginscreen.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{985F585F-5C2D-4646-970D-5B01511B8496}|MainBankProject\\MainBankProject.vcxproj|solutionrelative:MainBankProject\\clsLoginscreen.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{985F585F-5C2D-4646-970D-5B01511B8496}|MainBankProject\\MainBankProject.vcxproj|D:\\esraa\\c\u002B\u002B\\lessons\\MainBankProject\\MainBankProject\\clsUser.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{985F585F-5C2D-4646-970D-5B01511B8496}|MainBankProject\\MainBankProject.vcxproj|solutionrelative:MainBankProject\\clsUser.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{985F585F-5C2D-4646-970D-5B01511B8496}|MainBankProject\\MainBankProject.vcxproj|D:\\esraa\\c\u002B\u002B\\lessons\\MainBankProject\\MainBankProject\\ClsManageUsersScreen.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{985F585F-5C2D-4646-970D-5B01511B8496}|MainBankProject\\MainBankProject.vcxproj|solutionrelative:MainBankProject\\ClsManageUsersScreen.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{985F585F-5C2D-4646-970D-5B01511B8496}|MainBankProject\\MainBankProject.vcxproj|D:\\esraa\\c\u002B\u002B\\lessons\\MainBankProject\\MainBankProject\\Global.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{985F585F-5C2D-4646-970D-5B01511B8496}|MainBankProject\\MainBankProject.vcxproj|solutionrelative:MainBankProject\\Global.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{985F585F-5C2D-4646-970D-5B01511B8496}|MainBankProject\\MainBankProject.vcxproj|D:\\esraa\\c\u002B\u002B\\lessons\\MainBankProject\\MainBankProject\\clsLogListScreen.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{985F585F-5C2D-4646-970D-5B01511B8496}|MainBankProject\\MainBankProject.vcxproj|solutionrelative:MainBankProject\\clsLogListScreen.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{985F585F-5C2D-4646-970D-5B01511B8496}|MainBankProject\\MainBankProject.vcxproj|D:\\esraa\\c\u002B\u002B\\lessons\\MainBankProject\\MainBankProject\\clsTransferScreen.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{985F585F-5C2D-4646-970D-5B01511B8496}|MainBankProject\\MainBankProject.vcxproj|solutionrelative:MainBankProject\\clsTransferScreen.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{985F585F-5C2D-4646-970D-5B01511B8496}|MainBankProject\\MainBankProject.vcxproj|D:\\esraa\\c\u002B\u002B\\lessons\\MainBankProject\\MainBankProject\\clsLogManagement.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{985F585F-5C2D-4646-970D-5B01511B8496}|MainBankProject\\MainBankProject.vcxproj|solutionrelative:MainBankProject\\clsLogManagement.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{985F585F-5C2D-4646-970D-5B01511B8496}|MainBankProject\\MainBankProject.vcxproj|D:\\esraa\\c\u002B\u002B\\lessons\\MainBankProject\\MainBankProject\\ClsWithDrawScreen.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{985F585F-5C2D-4646-970D-5B01511B8496}|MainBankProject\\MainBankProject.vcxproj|solutionrelative:MainBankProject\\ClsWithDrawScreen.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{985F585F-5C2D-4646-970D-5B01511B8496}|MainBankProject\\MainBankProject.vcxproj|D:\\esraa\\c\u002B\u002B\\lessons\\MainBankProject\\MainBankProject\\clsAddNewUserScreen.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{985F585F-5C2D-4646-970D-5B01511B8496}|MainBankProject\\MainBankProject.vcxproj|solutionrelative:MainBankProject\\clsAddNewUserScreen.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{985F585F-5C2D-4646-970D-5B01511B8496}|MainBankProject\\MainBankProject.vcxproj|D:\\esraa\\c\u002B\u002B\\lessons\\MainBankProject\\MainBankProject\\clsTotalBalancesScreen.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{985F585F-5C2D-4646-970D-5B01511B8496}|MainBankProject\\MainBankProject.vcxproj|solutionrelative:MainBankProject\\clsTotalBalancesScreen.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{985F585F-5C2D-4646-970D-5B01511B8496}|MainBankProject\\MainBankProject.vcxproj|D:\\esraa\\c\u002B\u002B\\lessons\\MainBankProject\\MainBankProject\\ClsFindClient.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{985F585F-5C2D-4646-970D-5B01511B8496}|MainBankProject\\MainBankProject.vcxproj|solutionrelative:MainBankProject\\ClsFindClient.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{985F585F-5C2D-4646-970D-5B01511B8496}|MainBankProject\\MainBankProject.vcxproj|D:\\esraa\\c\u002B\u002B\\lessons\\MainBankProject\\MainBankProject\\ClsUpdateClient.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{985F585F-5C2D-4646-970D-5B01511B8496}|MainBankProject\\MainBankProject.vcxproj|solutionrelative:MainBankProject\\ClsUpdateClient.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{985F585F-5C2D-4646-970D-5B01511B8496}|MainBankProject\\MainBankProject.vcxproj|D:\\esraa\\c\u002B\u002B\\lessons\\MainBankProject\\MainBankProject\\ClsAddNewClient.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{985F585F-5C2D-4646-970D-5B01511B8496}|MainBankProject\\MainBankProject.vcxproj|solutionrelative:MainBankProject\\ClsAddNewClient.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{985F585F-5C2D-4646-970D-5B01511B8496}|MainBankProject\\MainBankProject.vcxproj|D:\\esraa\\c\u002B\u002B\\lessons\\MainBankProject\\MainBankProject\\clsFindUserScreen.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{985F585F-5C2D-4646-970D-5B01511B8496}|MainBankProject\\MainBankProject.vcxproj|solutionrelative:MainBankProject\\clsFindUserScreen.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{985F585F-5C2D-4646-970D-5B01511B8496}|MainBankProject\\MainBankProject.vcxproj|D:\\esraa\\c\u002B\u002B\\lessons\\MainBankProject\\MainBankProject\\clsUpdateUserScreen.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{985F585F-5C2D-4646-970D-5B01511B8496}|MainBankProject\\MainBankProject.vcxproj|solutionrelative:MainBankProject\\clsUpdateUserScreen.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{985F585F-5C2D-4646-970D-5B01511B8496}|MainBankProject\\MainBankProject.vcxproj|D:\\esraa\\c\u002B\u002B\\lessons\\MainBankProject\\MainBankProject\\clsDeleteUserScreen.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{985F585F-5C2D-4646-970D-5B01511B8496}|MainBankProject\\MainBankProject.vcxproj|solutionrelative:MainBankProject\\clsDeleteUserScreen.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{985F585F-5C2D-4646-970D-5B01511B8496}|MainBankProject\\MainBankProject.vcxproj|D:\\esraa\\c\u002B\u002B\\lessons\\MainBankProject\\MainBankProject\\ClsDepositScreen.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{985F585F-5C2D-4646-970D-5B01511B8496}|MainBankProject\\MainBankProject.vcxproj|solutionrelative:MainBankProject\\ClsDepositScreen.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 16,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ClsBankClient.h",
+              "DocumentMoniker": "D:\\esraa\\c\u002B\u002B\\lessons\\MainBankProject\\MainBankProject\\ClsBankClient.h",
+              "RelativeDocumentMoniker": "MainBankProject\\ClsBankClient.h",
+              "ToolTip": "D:\\esraa\\c\u002B\u002B\\lessons\\MainBankProject\\MainBankProject\\ClsBankClient.h",
+              "RelativeToolTip": "MainBankProject\\ClsBankClient.h",
+              "ViewState": "AgIAAHwAAAAAAAAAAAAuwIkAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-02-24T18:29:20.935Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "clsFinCurrency.h",
+              "DocumentMoniker": "D:\\esraa\\c\u002B\u002B\\lessons\\MainBankProject\\MainBankProject\\clsFinCurrency.h",
+              "RelativeDocumentMoniker": "MainBankProject\\clsFinCurrency.h",
+              "ToolTip": "D:\\esraa\\c\u002B\u002B\\lessons\\MainBankProject\\MainBankProject\\clsFinCurrency.h",
+              "RelativeToolTip": "MainBankProject\\clsFinCurrency.h",
+              "ViewState": "AgIAABUAAAAAAAAAAAAAABMAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-03-05T20:29:45.503Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "clsCurrencyList.h",
+              "DocumentMoniker": "D:\\esraa\\c\u002B\u002B\\lessons\\MainBankProject\\MainBankProject\\clsCurrencyList.h",
+              "RelativeDocumentMoniker": "MainBankProject\\clsCurrencyList.h",
+              "ToolTip": "D:\\esraa\\c\u002B\u002B\\lessons\\MainBankProject\\MainBankProject\\clsCurrencyList.h",
+              "RelativeToolTip": "MainBankProject\\clsCurrencyList.h",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABwAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-03-05T20:03:43.341Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "clsCurrencyMainMenue.h",
+              "DocumentMoniker": "D:\\esraa\\c\u002B\u002B\\lessons\\MainBankProject\\MainBankProject\\clsCurrencyMainMenue.h",
+              "RelativeDocumentMoniker": "MainBankProject\\clsCurrencyMainMenue.h",
+              "ToolTip": "D:\\esraa\\c\u002B\u002B\\lessons\\MainBankProject\\MainBankProject\\clsCurrencyMainMenue.h",
+              "RelativeToolTip": "MainBankProject\\clsCurrencyMainMenue.h",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAcwCAAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-03-05T18:38:12.879Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ClsCurrency.h",
+              "DocumentMoniker": "D:\\esraa\\c\u002B\u002B\\lessons\\MainBankProject\\MainBankProject\\ClsCurrency.h",
+              "RelativeDocumentMoniker": "MainBankProject\\ClsCurrency.h",
+              "ToolTip": "D:\\esraa\\c\u002B\u002B\\lessons\\MainBankProject\\MainBankProject\\ClsCurrency.h",
+              "RelativeToolTip": "MainBankProject\\ClsCurrency.h",
+              "ViewState": "AgIAAFQAAAAAAAAAAAAAAMYAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-03-05T17:43:00.437Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ClsUtil.h",
+              "DocumentMoniker": "D:\\esraa\\c\u002B\u002B\\lessons\\MainBankProject\\MainBankProject\\ClsUtil.h",
+              "RelativeDocumentMoniker": "MainBankProject\\ClsUtil.h",
+              "ToolTip": "D:\\esraa\\c\u002B\u002B\\lessons\\MainBankProject\\MainBankProject\\ClsUtil.h",
+              "RelativeToolTip": "MainBankProject\\ClsUtil.h",
+              "ViewState": "AgIAAC0AAAAAAAAAAAAAABMBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-02-24T20:36:52.689Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "MainBankProject.cpp",
+              "DocumentMoniker": "D:\\esraa\\c\u002B\u002B\\lessons\\MainBankProject\\MainBankProject\\MainBankProject.cpp",
+              "RelativeDocumentMoniker": "MainBankProject\\MainBankProject.cpp",
+              "ToolTip": "D:\\esraa\\c\u002B\u002B\\lessons\\MainBankProject\\MainBankProject\\MainBankProject.cpp",
+              "RelativeToolTip": "MainBankProject\\MainBankProject.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-02-24T18:15:44.285Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "ClsInputValidation.h",
+              "DocumentMoniker": "D:\\esraa\\c\u002B\u002B\\lessons\\MainBankProject\\MainBankProject\\ClsInputValidation.h",
+              "RelativeDocumentMoniker": "MainBankProject\\ClsInputValidation.h",
+              "ToolTip": "D:\\esraa\\c\u002B\u002B\\lessons\\MainBankProject\\MainBankProject\\ClsInputValidation.h",
+              "RelativeToolTip": "MainBankProject\\ClsInputValidation.h",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAB8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-02-28T12:58:44.748Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "ClsTransactionscreen.h",
+              "DocumentMoniker": "D:\\esraa\\c\u002B\u002B\\lessons\\MainBankProject\\MainBankProject\\ClsTransactionscreen.h",
+              "RelativeDocumentMoniker": "MainBankProject\\ClsTransactionscreen.h",
+              "ToolTip": "D:\\esraa\\c\u002B\u002B\\lessons\\MainBankProject\\MainBankProject\\ClsTransactionscreen.h",
+              "RelativeToolTip": "MainBankProject\\ClsTransactionscreen.h",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAgwAwAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-02-28T10:45:56.813Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "clsUpdateCurrencyRate.h",
+              "DocumentMoniker": "D:\\esraa\\c\u002B\u002B\\lessons\\MainBankProject\\MainBankProject\\clsUpdateCurrencyRate.h",
+              "RelativeDocumentMoniker": "MainBankProject\\clsUpdateCurrencyRate.h",
+              "ToolTip": "D:\\esraa\\c\u002B\u002B\\lessons\\MainBankProject\\MainBankProject\\clsUpdateCurrencyRate.h",
+              "RelativeToolTip": "MainBankProject\\clsUpdateCurrencyRate.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAABfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-03-06T22:08:41.248Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "clsCurrencyCalculator.h",
+              "DocumentMoniker": "D:\\esraa\\c\u002B\u002B\\lessons\\MainBankProject\\MainBankProject\\clsCurrencyCalculator.h",
+              "RelativeDocumentMoniker": "MainBankProject\\clsCurrencyCalculator.h",
+              "ToolTip": "D:\\esraa\\c\u002B\u002B\\lessons\\MainBankProject\\MainBankProject\\clsCurrencyCalculator.h",
+              "RelativeToolTip": "MainBankProject\\clsCurrencyCalculator.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-03-07T10:30:45.358Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "clsLoginscreen.h",
+              "DocumentMoniker": "D:\\esraa\\c\u002B\u002B\\lessons\\MainBankProject\\MainBankProject\\clsLoginscreen.h",
+              "RelativeDocumentMoniker": "MainBankProject\\clsLoginscreen.h",
+              "ToolTip": "D:\\esraa\\c\u002B\u002B\\lessons\\MainBankProject\\MainBankProject\\clsLoginscreen.h",
+              "RelativeToolTip": "MainBankProject\\clsLoginscreen.h",
+              "ViewState": "AgIAACsAAAAAAAAAAAAQwC0AAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-03-01T10:35:11.137Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "clsUser.h",
+              "DocumentMoniker": "D:\\esraa\\c\u002B\u002B\\lessons\\MainBankProject\\MainBankProject\\clsUser.h",
+              "RelativeDocumentMoniker": "MainBankProject\\clsUser.h",
+              "ToolTip": "D:\\esraa\\c\u002B\u002B\\lessons\\MainBankProject\\MainBankProject\\clsUser.h",
+              "RelativeToolTip": "MainBankProject\\clsUser.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-02-28T19:18:48.055Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "ClsScreen.h",
+              "DocumentMoniker": "D:\\esraa\\c\u002B\u002B\\lessons\\MainBankProject\\MainBankProject\\ClsScreen.h",
+              "RelativeDocumentMoniker": "MainBankProject\\ClsScreen.h",
+              "ToolTip": "D:\\esraa\\c\u002B\u002B\\lessons\\MainBankProject\\MainBankProject\\ClsScreen.h",
+              "RelativeToolTip": "MainBankProject\\ClsScreen.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-02-26T19:17:39.545Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ClsString.h",
+              "DocumentMoniker": "D:\\esraa\\c\u002B\u002B\\lessons\\MainBankProject\\MainBankProject\\ClsString.h",
+              "RelativeDocumentMoniker": "MainBankProject\\ClsString.h",
+              "ToolTip": "D:\\esraa\\c\u002B\u002B\\lessons\\MainBankProject\\MainBankProject\\ClsString.h",
+              "RelativeToolTip": "MainBankProject\\ClsString.h",
+              "ViewState": "AgIAABICAAAAAAAAAAAIwDcBAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-02-24T18:17:24.398Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "ClsMainScreen.h",
+              "DocumentMoniker": "D:\\esraa\\c\u002B\u002B\\lessons\\MainBankProject\\MainBankProject\\ClsMainScreen.h",
+              "RelativeDocumentMoniker": "MainBankProject\\ClsMainScreen.h",
+              "ToolTip": "D:\\esraa\\c\u002B\u002B\\lessons\\MainBankProject\\MainBankProject\\ClsMainScreen.h",
+              "RelativeToolTip": "MainBankProject\\ClsMainScreen.h",
+              "ViewState": "AgIAAKoAAAAAAAAAAAAQwCYAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-02-28T12:45:36.79Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Global.h",
+              "DocumentMoniker": "D:\\esraa\\c\u002B\u002B\\lessons\\MainBankProject\\MainBankProject\\Global.h",
+              "RelativeDocumentMoniker": "MainBankProject\\Global.h",
+              "ToolTip": "D:\\esraa\\c\u002B\u002B\\lessons\\MainBankProject\\MainBankProject\\Global.h",
+              "RelativeToolTip": "MainBankProject\\Global.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-03-01T10:33:42.051Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "ClsManageUsersScreen.h",
+              "DocumentMoniker": "D:\\esraa\\c\u002B\u002B\\lessons\\MainBankProject\\MainBankProject\\ClsManageUsersScreen.h",
+              "RelativeDocumentMoniker": "MainBankProject\\ClsManageUsersScreen.h",
+              "ToolTip": "D:\\esraa\\c\u002B\u002B\\lessons\\MainBankProject\\MainBankProject\\ClsManageUsersScreen.h",
+              "RelativeToolTip": "MainBankProject\\ClsManageUsersScreen.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAI4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-02-28T18:38:06.699Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "clsLogListScreen.h",
+              "DocumentMoniker": "D:\\esraa\\c\u002B\u002B\\lessons\\MainBankProject\\MainBankProject\\clsLogListScreen.h",
+              "RelativeDocumentMoniker": "MainBankProject\\clsLogListScreen.h",
+              "ToolTip": "D:\\esraa\\c\u002B\u002B\\lessons\\MainBankProject\\MainBankProject\\clsLogListScreen.h",
+              "RelativeToolTip": "MainBankProject\\clsLogListScreen.h",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABwAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-03-04T19:04:16.723Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ClsDate.h",
+              "DocumentMoniker": "D:\\esraa\\c\u002B\u002B\\lessons\\MainBankProject\\MainBankProject\\ClsDate.h",
+              "RelativeDocumentMoniker": "MainBankProject\\ClsDate.h",
+              "ToolTip": "D:\\esraa\\c\u002B\u002B\\lessons\\MainBankProject\\MainBankProject\\ClsDate.h",
+              "RelativeToolTip": "MainBankProject\\ClsDate.h",
+              "ViewState": "AgIAACUEAAAAAAAAAAAAACcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-02-24T21:23:24.828Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "clsTransferScreen.h",
+              "DocumentMoniker": "D:\\esraa\\c\u002B\u002B\\lessons\\MainBankProject\\MainBankProject\\clsTransferScreen.h",
+              "RelativeDocumentMoniker": "MainBankProject\\clsTransferScreen.h",
+              "ToolTip": "D:\\esraa\\c\u002B\u002B\\lessons\\MainBankProject\\MainBankProject\\clsTransferScreen.h",
+              "RelativeToolTip": "MainBankProject\\clsTransferScreen.h",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAFsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-03-03T06:34:14.05Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "clsLogManagement.h",
+              "DocumentMoniker": "D:\\esraa\\c\u002B\u002B\\lessons\\MainBankProject\\MainBankProject\\clsLogManagement.h",
+              "RelativeDocumentMoniker": "MainBankProject\\clsLogManagement.h",
+              "ToolTip": "D:\\esraa\\c\u002B\u002B\\lessons\\MainBankProject\\MainBankProject\\clsLogManagement.h",
+              "RelativeToolTip": "MainBankProject\\clsLogManagement.h",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAcAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-03-02T13:04:31.342Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "ClsWithDrawScreen.h",
+              "DocumentMoniker": "D:\\esraa\\c\u002B\u002B\\lessons\\MainBankProject\\MainBankProject\\ClsWithDrawScreen.h",
+              "RelativeDocumentMoniker": "MainBankProject\\ClsWithDrawScreen.h",
+              "ToolTip": "D:\\esraa\\c\u002B\u002B\\lessons\\MainBankProject\\MainBankProject\\ClsWithDrawScreen.h",
+              "RelativeToolTip": "MainBankProject\\ClsWithDrawScreen.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-02-28T13:54:56.838Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "clsAddNewUserScreen.h",
+              "DocumentMoniker": "D:\\esraa\\c\u002B\u002B\\lessons\\MainBankProject\\MainBankProject\\clsAddNewUserScreen.h",
+              "RelativeDocumentMoniker": "MainBankProject\\clsAddNewUserScreen.h",
+              "ToolTip": "D:\\esraa\\c\u002B\u002B\\lessons\\MainBankProject\\MainBankProject\\clsAddNewUserScreen.h",
+              "RelativeToolTip": "MainBankProject\\clsAddNewUserScreen.h",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAADEAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-02-28T20:44:21.077Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "clsTotalBalancesScreen.h",
+              "DocumentMoniker": "D:\\esraa\\c\u002B\u002B\\lessons\\MainBankProject\\MainBankProject\\clsTotalBalancesScreen.h",
+              "RelativeDocumentMoniker": "MainBankProject\\clsTotalBalancesScreen.h",
+              "ToolTip": "D:\\esraa\\c\u002B\u002B\\lessons\\MainBankProject\\MainBankProject\\clsTotalBalancesScreen.h",
+              "RelativeToolTip": "MainBankProject\\clsTotalBalancesScreen.h",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-02-28T14:42:23.76Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "ClsClientsList.h",
+              "DocumentMoniker": "D:\\esraa\\c\u002B\u002B\\lessons\\MainBankProject\\MainBankProject\\ClsClientsList.h",
+              "RelativeDocumentMoniker": "MainBankProject\\ClsClientsList.h",
+              "ToolTip": "D:\\esraa\\c\u002B\u002B\\lessons\\MainBankProject\\MainBankProject\\ClsClientsList.h",
+              "RelativeToolTip": "MainBankProject\\ClsClientsList.h",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAAAkAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-02-27T19:33:57.586Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ClsDeleteClient.h",
+              "DocumentMoniker": "D:\\esraa\\c\u002B\u002B\\lessons\\MainBankProject\\MainBankProject\\ClsDeleteClient.h",
+              "RelativeDocumentMoniker": "MainBankProject\\ClsDeleteClient.h",
+              "ToolTip": "D:\\esraa\\c\u002B\u002B\\lessons\\MainBankProject\\MainBankProject\\ClsDeleteClient.h",
+              "RelativeToolTip": "MainBankProject\\ClsDeleteClient.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-02-27T19:21:08.883Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "clsListUsersScreen.h",
+              "DocumentMoniker": "D:\\esraa\\c\u002B\u002B\\lessons\\MainBankProject\\MainBankProject\\clsListUsersScreen.h",
+              "RelativeDocumentMoniker": "MainBankProject\\clsListUsersScreen.h",
+              "ToolTip": "D:\\esraa\\c\u002B\u002B\\lessons\\MainBankProject\\MainBankProject\\clsListUsersScreen.h",
+              "RelativeToolTip": "MainBankProject\\clsListUsersScreen.h",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABkAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-02-28T19:37:47.75Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "ClsFindClient.h",
+              "DocumentMoniker": "D:\\esraa\\c\u002B\u002B\\lessons\\MainBankProject\\MainBankProject\\ClsFindClient.h",
+              "RelativeDocumentMoniker": "MainBankProject\\ClsFindClient.h",
+              "ToolTip": "D:\\esraa\\c\u002B\u002B\\lessons\\MainBankProject\\MainBankProject\\ClsFindClient.h",
+              "RelativeToolTip": "MainBankProject\\ClsFindClient.h",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAwwBoAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-02-27T20:48:32.58Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "ClsUpdateClient.h",
+              "DocumentMoniker": "D:\\esraa\\c\u002B\u002B\\lessons\\MainBankProject\\MainBankProject\\ClsUpdateClient.h",
+              "RelativeDocumentMoniker": "MainBankProject\\ClsUpdateClient.h",
+              "ToolTip": "D:\\esraa\\c\u002B\u002B\\lessons\\MainBankProject\\MainBankProject\\ClsUpdateClient.h",
+              "RelativeToolTip": "MainBankProject\\ClsUpdateClient.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAwwC0AAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-02-27T20:27:28.17Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "ClsAddNewClient.h",
+              "DocumentMoniker": "D:\\esraa\\c\u002B\u002B\\lessons\\MainBankProject\\MainBankProject\\ClsAddNewClient.h",
+              "RelativeDocumentMoniker": "MainBankProject\\ClsAddNewClient.h",
+              "ToolTip": "D:\\esraa\\c\u002B\u002B\\lessons\\MainBankProject\\MainBankProject\\ClsAddNewClient.h",
+              "RelativeToolTip": "MainBankProject\\ClsAddNewClient.h",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAwwDIAAABHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-02-27T18:47:30.546Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "clsFindUserScreen.h",
+              "DocumentMoniker": "D:\\esraa\\c\u002B\u002B\\lessons\\MainBankProject\\MainBankProject\\clsFindUserScreen.h",
+              "RelativeDocumentMoniker": "MainBankProject\\clsFindUserScreen.h",
+              "ToolTip": "D:\\esraa\\c\u002B\u002B\\lessons\\MainBankProject\\MainBankProject\\clsFindUserScreen.h",
+              "RelativeToolTip": "MainBankProject\\clsFindUserScreen.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-03-01T10:15:45.974Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "clsUpdateUserScreen.h",
+              "DocumentMoniker": "D:\\esraa\\c\u002B\u002B\\lessons\\MainBankProject\\MainBankProject\\clsUpdateUserScreen.h",
+              "RelativeDocumentMoniker": "MainBankProject\\clsUpdateUserScreen.h",
+              "ToolTip": "D:\\esraa\\c\u002B\u002B\\lessons\\MainBankProject\\MainBankProject\\clsUpdateUserScreen.h",
+              "RelativeToolTip": "MainBankProject\\clsUpdateUserScreen.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-03-01T09:07:42.598Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "clsDeleteUserScreen.h",
+              "DocumentMoniker": "D:\\esraa\\c\u002B\u002B\\lessons\\MainBankProject\\MainBankProject\\clsDeleteUserScreen.h",
+              "RelativeDocumentMoniker": "MainBankProject\\clsDeleteUserScreen.h",
+              "ToolTip": "D:\\esraa\\c\u002B\u002B\\lessons\\MainBankProject\\MainBankProject\\clsDeleteUserScreen.h",
+              "RelativeToolTip": "MainBankProject\\clsDeleteUserScreen.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-03-01T08:42:44.978Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "clsPerson.h",
+              "DocumentMoniker": "D:\\esraa\\c\u002B\u002B\\lessons\\MainBankProject\\MainBankProject\\clsPerson.h",
+              "RelativeDocumentMoniker": "MainBankProject\\clsPerson.h",
+              "ToolTip": "D:\\esraa\\c\u002B\u002B\\lessons\\MainBankProject\\MainBankProject\\clsPerson.h",
+              "RelativeToolTip": "MainBankProject\\clsPerson.h",
+              "ViewState": "AgIAABUAAAAAAAAAAAAAAE4AAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-02-24T18:29:51.218Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "ClsDepositScreen.h",
+              "DocumentMoniker": "D:\\esraa\\c\u002B\u002B\\lessons\\MainBankProject\\MainBankProject\\ClsDepositScreen.h",
+              "RelativeDocumentMoniker": "MainBankProject\\ClsDepositScreen.h",
+              "ToolTip": "D:\\esraa\\c\u002B\u002B\\lessons\\MainBankProject\\MainBankProject\\ClsDepositScreen.h",
+              "RelativeToolTip": "MainBankProject\\ClsDepositScreen.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACkAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-02-28T13:30:14.3Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
