@@ -1,0 +1,30 @@
+(
+echo # Visual Studio
+echo .vs/
+echo *.user
+echo *.suo
+echo *.VC.db
+echo *.VC.VC.opendb
+echo.
+echo # Build output
+echo x64/
+echo x86/
+echo Debug/
+echo Release/
+echo MainBankProject/x64/
+echo MainBankProject/Debug/
+echo MainBankProject/Release/
+echo.
+echo # C/C++ artifacts
+echo *.exe
+echo *.dll
+echo *.pdb
+echo *.obj
+echo *.ilk
+echo *.idb
+echo *.tlog
+echo *.log
+echo *.recipe
+echo *.res
+echo *.aps
+) > .gitignore
