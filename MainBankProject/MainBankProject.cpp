@@ -19,10 +19,10 @@ int main(){
     clsUtil Object;
     cout << Object.MyMax<char>('y', 'c');
 
-    clsInputValidate Objeeeee; 
-    cout<< "IS Number Between ? " << Objeeeee.IsNumberBetween(10, 1, 20);
+    clsInputValidate ValidateInputs; 
+    cout<< "Is Number Between ? " << ValidateInputs.IsNumberBetween(10, 1, 20);
     float number;
-    number = Objeeeee.ReadNumber<float>();
+    number = ValidateInputs.ReadNumber<float>();
 
     cout << "The Number You Entered Is : " << number << endl;
     return 0; 
