@@ -20,7 +20,7 @@ private:
     };
 
     static void  _GoBackToManageUsersMenue() {
-        cout << setw(37) << left << "" << "\n\tPress any key to go back to Manage Users Menue...\n";
+        cout << setw(37) << left << "" << "\n\tPress any key to go back to Manage Users Menu...\n";
 
         system("pause>0");
         ShdowManageUsersScreen();
@@ -29,7 +29,7 @@ private:
 
     static short _ReadManageUsersMenueOption()
     {
-        cout << setw(37) << left << "" << "Choose what do you want to do? [1 to 6]? ";
+        cout << setw(37) << left << "" << "Choose Option From  [1 to 6]? ";
         short Choice = clsInputValidate::ReadIntNumberBetween(1, 6, "Enter Number between 1 to 8? ");
         return Choice;
     }

@@ -27,14 +27,14 @@ private:
 
     static short _ReadMainMenueOption()
     {
-        cout << setw(37) << left << "" << "Choose what do you want to do? [1 to 10]? ";
+        cout << setw(37) << left << "" << "Choose Option From ? [1 to 10]? ";
         short Choice = clsInputValidate::ReadIntNumberBetween(1, 10, "Enter Number between 1 to 10 ? ");
         return Choice;
     }
 
     static  void _GoBackToMainMenue()
     {
-        cout << setw(37) << left << "" << "\n\tPress any key to go back to Main Menue...\n";
+        cout << setw(37) << left << "" << "\n\tPress any key to go back to Main Menu...\n";
 
         system("pause>0");
         ShowMainMenue();
