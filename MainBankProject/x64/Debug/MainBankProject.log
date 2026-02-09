@@ -120,8 +120,4 @@ D:\esraa\c++\lessons\MainBankProject\MainBankProject\clsCurrencyCalculator.h(23,
 D:\esraa\c++\lessons\MainBankProject\MainBankProject\clsUtil.h(63,5): warning C4102: 'defualt': unreferenced label
   (compiling source file 'MainBankProject.cpp')
   
-D:\esraa\c++\lessons\MainBankProject\MainBankProject\clsBankClient.h(343,1): warning C4715: 'clsBankClient::Save': not all control paths return a value
-D:\esraa\c++\lessons\MainBankProject\MainBankProject\clsFinCurrency.h(53,1): warning C4715: 'clsFinCurrency::_PerformChoiceFind': not all control paths return a value
-D:\esraa\c++\lessons\MainBankProject\MainBankProject\clsUser.h(373,1): warning C4715: 'clsUser::Save': not all control paths return a value
-D:\esraa\c++\lessons\MainBankProject\MainBankProject\clsString.h(560,1): warning C4715: 'clsString::NumberToText': not all control paths return a value
   MainBankProject.vcxproj -> D:\esraa\c++\lessons\MainBankProject\x64\Debug\MainBankProject.exe

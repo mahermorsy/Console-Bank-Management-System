@@ -7,7 +7,9 @@
 
 
 int main(){
-    
+	//clsTransferScreen::ShowTransferScreen();
+	//To Test Login Screen While Loop To Allow User To Try Again If Login Failed
+	//And To Allow User To Login Again After Logout
     while (true) {
 
         if (!clsLoginscreen::ShowLoginScreen()) {
